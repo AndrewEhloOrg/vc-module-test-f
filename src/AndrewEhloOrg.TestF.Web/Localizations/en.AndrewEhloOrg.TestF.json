@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "test-f:create": "Create TestF related data",
+    "test-f:read": "View TestF related data",
+    "test-f:update": "Update TestF related data",
+    "test-f:delete": "Delete TestF related data"
+  }
+}
